@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="../assets/logo.png" type="image/png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+        <link rel="stylesheet" href="../css/styles3.css">
+        <link rel="stylesheet" href="../css/styles-productos.css">
+        <!-- Incluye el archivo CSS de Slick -->
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+        <!-- Incluye el archivo JS de Slick -->
+        <script type="text/javascript" src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+        <title>PRODUCTOS</title>
+    </head>
+    <body>
+        <!--======================= HEADER===============-->
+        <header class="header1 scroll-header" id="header1">
+            <nav class="nav container">
+                <!-- Logo a la izquierda -->
+                <div class="div__logo">
+                    <a href="../index.html" class="nav__logo1">
+                        <img src="../assets/logo.png" alt="" class="nav__logo-icon">&nbsp;GRUPO CARONI COMPUTER
+                    </a>
+                </div>
+                
+                    <!-- Ícono del menú hamburguesa (derecha) -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+                <!-- Menú oculto que se despliega -->
+                <div class="nav__menu" id="nav-menu">
+                    <div class="nav__logo-wrapper">
+                        <img src="../assets/logo.png" alt="Logo Gruponet" class="nav__logo-img">
+                    </div>
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="../index.html" class="nav__link1">Inicio</a></li>
+                        <li class="nav__item"><a href="productos.html" class="nav__link active">Productos</a></li>
+                        <li class="nav__item"><a href="servicios.html" class="nav__link1">Servicios</a></li>
+                        <li class="nav__item"><a href="nosotros.html" class="nav__link1">Nosotros</a></li>
+                        <li class="nav__item"><a href="envios.html" class="nav__link1">Envios</a></li>
+                    </ul>
+                    <!-- Buscador móvil -->
+                    <div class="mobile-search">
+                        <form id="form-busqueda-movil" class="header__search">
+                            <div class="search-container">
+                                <input type="search" name="search" id="input-busqueda-movil" class="header__input" placeholder="Buscar productos">
+                                <button type="submit" class="search-btn"><i class="bx bx-search-alt"></i></button>
+                            </div>
+                        </form>
+                    </div>
+            
+                    <!-- Botón cerrar -->
+                    <div class="nav__close" id="nav-close">
+                        <i class='bx bx-x'></i>
+                    </div>
+                </div>
+            
+                <!-- Buscador escritorio -->
+                <form id="form-busqueda-escritorio" class="header__search solo-escritorio">
+                    <div class="search-container">
+                        <input type="search" name="search" id="input-busqueda-escritorio" class="header__input" placeholder="Buscar productos">
+                        
+                        <button type="submit" class="search-btn"><i class="bx bx-search-alt"></i></button>
+                    </div>
+                </form>
+            </nav>         
+        </header>
+        
+    <!--================== BREADCRUMB ==================-->
+    <section class="breadcrumb__section container">
+        <nav class="breadcrumb__nav">
+            <span class="breadcrumb__item">Productos</span>
+        </nav>
+    </section>
+
+    <!--================== Menu ==================-->
+    <!-- ==================== MENÚ DE CATEGORÍAS PARA ESCRITORIO ==================== -->
+    <div class="productos__layout container">
+        <div class="productos__layout">
+            <aside class="menu-escritorio">
+                <ul class="categoria-lista" id="categoria-lista">
+                    <!-- Las categorías se agregarán aquí con JS -->
+                </ul>
+            </aside>
+
+            <!-- ==================== MENÚ PARA MÓVILES ==================== -->
+            <div class="menu-movil">
+                <div class="menu-movil-botones">
+                    <button id="menuToggleCategoria" class="menu-toggle">☰ Categorías</button>
+                    <button id="menuToggleMarca" class="menu-toggle" style="display: none;">🔽 Marcas</button>
+                </div>
+
+                <!-- Menú lateral de categorías -->
+                <aside class="menu-lateral" id="menuCategoria">
+                    <div class="menu-header">
+                        <span>Categorías</span>
+                        <button class="cerrar-menu" id="cerrarCategoria">✕</button>
+                    </div>
+                    <ul class="menu-categorias" id="menu-categorias">
+                        <!-- Las categorías se agregarán aquí con JS -->
+                    </ul>
+                </aside>
+
+                <!-- Menú lateral de marcas -->
+                <aside class="menu-lateral" id="menuMarca">
+                    <div class="menu-header">
+                        <span>Marcas</span>
+                        <button class="cerrar-menu" id="cerrarMarca">✕</button>
+                    </div>
+                    <ul class="menu-marcas" id="listaMarcas">
+                        <!-- Las marcas se agregarán aquí con JS -->
+                    </ul>
+                </aside>
+
+                <!-- Fondo oscuro para cerrar menús tocando fuera -->
+                <div class="overlay" id="menuOverlay"></div>
+            </div>
+        </div>
+
+        <!-- TARJETA -->
+        <main class="contenido-productos">
+            <div class="grid-tarjetas" id="contenedor-productos">
+                <!-- Los productos se agregarán aquí con JS -->
+            </div>
+        </main>
+    </div>
+
+    <div class="paginacion-container"></div>
+                <div class="paginacion-container"></div>
+        <!--====================== FOOTER ===========================-->
+            <footer class="footer section" id="footer">
+
+                <div class="footer__container container grid">
+                    <div class="footer__content">
+                        <h3 class="footer__title" id="info-title">Información</h3>
+                        <div class="footer__details" id="info-details">
+                            <ul class="footer__list">
+                            <li>
+                                <a href="" class="footer__link" target="_blank">
+                                    Villa Icabaru Manzana <br>Ud123, Puerto, Cuidad Guayana<br>1080, Bolivar, Venezuela.
+                                </a>
+                            </li>
+                            <li>Telefono: <br>+58 111-111111</li>
+                            <li>Atencion <br>
+                                Lunes - Viernes: 8am a 5pm <br>
+                                Sabado: 9am a 12pm
+                            </li>
+                        </ul>
+                        </div>
+                    </div>
+            
+                    <div class="footer__content">
+                        <h3 class="footer__title" id="services-title">Servicios</h3>
+                        <div class="footer__details" id="services-details">
+                            <ul class="footer__links">
+                                <li><a href="../view/servicios.html#servicio-electronico" class="footer__link">Servicio Electrónico</a></li>
+                                <li><a href="../view/servicios.html#servicio-tecnico" class="footer__link">Servicio Técnico</a></li>
+                                <li><a href="" class="footer__link" target="_blank">Diagnóstico</a></li>
+                                <li><a href="" class="footer__link" target="_blank">Mantenimiento</a></li>
+                                <li><a href="" class="footer__link" target="_blank">Sistema Operativo</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                
+
+                    <div class="footer__content">
+                        <h3 class="footer__title" id="about-us-title">Sobre Nosotros</h3>
+                        <div class="footer__details" id="about-us-details">
+                            <ul class="footer__links">
+                                <li><a href="" target="_blank" class="footer__link">Centro de Ayuda</a></li>
+                                <li><a href="../view/envios.html" class="footer__link">Atención al Cliente</a></li>
+                                <li><a href="../view/nosotros.html" class="footer__link">Nosotros</a></li>
+                                <li><a href="../view/copyright.html" class="footer__link">Copyright</a></li>
+                            </ul>
+                        </div>
+                    </div>
+            
+                    <div class="footer__content">
+                        <h3 class="footer__title" id="social-media-title">Redes Sociales</h3>
+                        <div class="footer__details" id="social-media-details">
+                            <ul class="footer__social">
+                                <a href="" target="_blank" class="footer__social-link"><i class='bx bxl-facebook'></i></a>
+                                <a href="" target="_blank" class="footer__social-link"><i class='bx bxl-tiktok'></i></a>
+                                <a href="" target="_blank" class="footer__social-link"><i class='bx bxl-instagram'></i></a>
+                                <a href="" target="_blank" class="footer__social-link"><i class='bx bxl-whatsapp'></i></a>
+                            </ul>
+                            <img src="assets/logo2.png" alt="" class="logo_redes-footer">
+                        </div>
+                    </div>
+                </div>
+                <span class="footer__copy">&#169; © 2023 - 2025 Grupo Caroni Computer.</span>
+            </footer>
+            <!--====================== SCROLL UP ====================-->
+            <a href="#" class="scrollup" id="scroll-up">
+                <i class='bx bx-up-arrow-alt scrollup__icon'></i>
+            </a>
+            <!--====================== SCROLL UP WHATSAPP ====================-->
+            <a href="" target="_blank" class="scrollup1" id="scroll-up1" target="_blank">
+                <i class='bx bxl-whatsapp scrollup__icon1'></i>
+            </a>
+            <script src="../js/main-inicio.js"></script>
+            <script src="../js/productos-menu.js"></script>
+                        <script src="../js/pageproductos.js"></script>
+            <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+            <script src="../js/index.js"></script>
+            
+        </body>
+    </html>

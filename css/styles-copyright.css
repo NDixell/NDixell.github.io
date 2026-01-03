@@ -1,0 +1,72 @@
+/* ============= VARIABLES NECESARIAS ============= */
+:root {
+  --first-color: hsl(220, 100%, 70%);
+  --title-color: hsl(0, 0%, 15%);
+  --text-color: hsl(0, 0%, 35%);
+  --body-color: hsl(0, 0%, 99%);
+
+  --body-font: 'Roboto', sans-serif;
+
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
+
+  --font-medium: 600;
+
+  --mb-3: 3rem;
+}
+
+/* ============ BASE LOCAL ============ */
+body {
+  background-color: var(--body-color);
+  color: var(--text-color);
+  font-family: var(--body-font);
+}
+
+h1, h2, h3, h4 {
+  color: var(--title-color);
+  font-weight: var(--font-medium);
+}
+
+@media (min-width: 1024px) {
+    .container {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+.copy{
+  max-width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section1 {
+  padding: 6.5rem 0 1rem;
+}
+
+.section__title {
+  position: relative;
+  font-size: var(--h2-font-size);
+  margin-bottom: var(--mb-3);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.section__title::before {
+  content: '';
+  position: absolute;
+  top: -1rem;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 67px;
+  height: 2px;
+  background-color: #00abff;
+}
+
+.copy p {
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: justify;
+  padding: 0 1rem;
+}
